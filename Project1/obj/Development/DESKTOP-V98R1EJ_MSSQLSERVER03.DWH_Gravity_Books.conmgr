@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="DESKTOP-V98R1EJ_MSSQLSERVER03.DWH_Gravity_Books"
+  DTS:DTSID="{48130241-931B-4085-98E9-DF745E499292}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=DESKTOP-V98R1EJ\MSSQLSERVER03;Initial Catalog=DWH_Gravity_Books;Provider=SQLNCLI11.1;Integrated Security=SSPI;Application Name=SSIS-project1-{48130241-931B-4085-98E9-DF745E499292}DESKTOP-V98R1EJ\MSSQLSERVER03.DWH_Gravity_Books;Auto Translate=False;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>

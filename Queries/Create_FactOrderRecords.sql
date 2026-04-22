@@ -1,0 +1,14 @@
+USE [DWH_Gravity_Books]
+GO 
+
+CREATE TABLE [dbo].[FactOrderRecords](
+	[orderBK] [int] NOT NULL,
+	[status_date] [datetime] NULL,
+	[status] [varchar](20) NULL,
+ CONSTRAINT [PK_FactOrderRecords] PRIMARY KEY CLUSTERED 
+(
+	[orderBK] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+) ON [PRIMARY]
+GO
+

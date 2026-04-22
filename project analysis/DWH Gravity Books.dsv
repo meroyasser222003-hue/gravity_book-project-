@@ -1,0 +1,416 @@
+﻿<DataSourceView xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="df9ab64a-646c-4d72-9e80-32d188f417ad" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>DWH Gravity Books</ID>
+  <Name>DWH Gravity Books</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:CurrentLayout</Name>
+      <Value>_ALL_TABLES_</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:SchemaRestriction</Name>
+      <Value></Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:RetrieveRelationships</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:Layouts</Name>
+      <Value>
+        <Layouts xmlns="">
+          <Diagram>
+            <Name>_ALL_TABLES_</Name>
+            <DiagramLayout />
+            <ShowRelationshipNames>False</ShowRelationshipNames>
+            <UseDiagramDefaultLayout>True</UseDiagramDefaultLayout>
+            <DiagramViewPortLeft>0</DiagramViewPortLeft>
+            <DiagramViewPortTop>0</DiagramViewPortTop>
+            <DiagramBoundingLeft>0</DiagramBoundingLeft>
+            <DiagramBoundingTop>0</DiagramBoundingTop>
+            <DiagramZoom>100</DiagramZoom>
+          </Diagram>
+        </Layouts>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <DataSourceID>DWH Gravity Books</DataSourceID>
+  <Schema>
+    <xs:schema id="DWH_x0020_Gravity_x0020_Books" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop">
+      <xs:element name="DWH_x0020_Gravity_x0020_Books" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:design-time-name="dfef8e4b-0629-4745-8995-43eb21a1004b">
+        <xs:complexType>
+          <xs:choice minOccurs="0" maxOccurs="unbounded">
+            <xs:element name="dbo_FactOrder" msprop:DbTableName="FactOrder" msprop:FriendlyName="FactOrder" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="6c81aeeb-1946-4bdc-95f4-f7f10d68c82b">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="order_id" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="order_id" msprop:DbColumnName="order_id" msprop:design-time-name="85b89dbd-59b8-4f40-b40e-c9573ac6c6ae" type="xs:int" />
+                  <xs:element name="orderBK" msprop:FriendlyName="orderBK" msprop:DbColumnName="orderBK" msprop:design-time-name="b1772061-7978-4dab-b79a-9dac692a12c2" type="xs:int" minOccurs="0" />
+                  <xs:element name="lineBK" msprop:FriendlyName="lineBK" msprop:DbColumnName="lineBK" msprop:design-time-name="b47fc468-8291-4275-8b5d-3fb50ddc3c1b" type="xs:int" minOccurs="0" />
+                  <xs:element name="bookSK" msprop:FriendlyName="bookSK" msprop:DbColumnName="bookSK" msprop:design-time-name="87b6ab4d-8eb7-49a7-860b-70dcff8f35b5" type="xs:int" minOccurs="0" />
+                  <xs:element name="customerSK" msprop:FriendlyName="customerSK" msprop:DbColumnName="customerSK" msprop:design-time-name="7d66d40d-a773-4874-92c0-00a177b58cff" type="xs:int" minOccurs="0" />
+                  <xs:element name="shippingMethodSK" msprop:FriendlyName="shippingMethodSK" msprop:DbColumnName="shippingMethodSK" msprop:design-time-name="8e376e79-62b7-43d9-b51d-f666c479102f" type="xs:int" minOccurs="0" />
+                  <xs:element name="DateSK" msprop:FriendlyName="DateSK" msprop:DbColumnName="DateSK" msprop:design-time-name="683cf6fd-9b09-4e6b-9076-09a8d5cd01a2" type="xs:int" minOccurs="0" />
+                  <xs:element name="books_price" msprop:FriendlyName="books_price" msprop:DbColumnName="books_price" msprop:design-time-name="9515ce92-d762-447c-ba42-333d7040aaca" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="shipping_cost" msprop:FriendlyName="shipping_cost" msprop:DbColumnName="shipping_cost" msprop:design-time-name="1ccc242a-a420-4d88-86d3-ea1bf7c25bef" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="OrderReceivedDate" msprop:FriendlyName="OrderReceivedDate" msprop:DbColumnName="OrderReceivedDate" msprop:design-time-name="5ecb1614-fbca-4a3f-916e-7c1506114d47" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="OrderReceived" msprop:FriendlyName="OrderReceived" msprop:DbColumnName="OrderReceived" msprop:design-time-name="3487fbac-cc5f-4f25-b2ec-6199b1aa143b" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="PendingDeliveryDate" msprop:FriendlyName="PendingDeliveryDate" msprop:DbColumnName="PendingDeliveryDate" msprop:design-time-name="ce593df9-a5a1-4d7b-8508-13ebdd22d238" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="PendingDelivery" msprop:FriendlyName="PendingDelivery" msprop:DbColumnName="PendingDelivery" msprop:design-time-name="2fd7dac2-86bf-41e1-b0c8-54e8bd613106" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="DeliveryInProgressDate" msprop:FriendlyName="DeliveryInProgressDate" msprop:DbColumnName="DeliveryInProgressDate" msprop:design-time-name="81ccff25-3452-4799-8b54-05ba574331c0" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="DeliveryInProgress" msprop:FriendlyName="DeliveryInProgress" msprop:DbColumnName="DeliveryInProgress" msprop:design-time-name="feda1222-21f4-4843-9a28-70fb084dc45d" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="DeliveredDate" msprop:FriendlyName="DeliveredDate" msprop:DbColumnName="DeliveredDate" msprop:design-time-name="08d8c95d-db65-4ee7-842b-b48f1f26a0b9" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="Delivered" msprop:FriendlyName="Delivered" msprop:DbColumnName="Delivered" msprop:design-time-name="4adabe92-e215-499b-a191-9c214cd22949" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="CancelledDate" msprop:FriendlyName="CancelledDate" msprop:DbColumnName="CancelledDate" msprop:design-time-name="ab678d85-8f65-486e-b427-569c2c645816" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="Cancelled" msprop:FriendlyName="Cancelled" msprop:DbColumnName="Cancelled" msprop:design-time-name="1ef29801-4171-4a70-8cac-9f3ee8543f50" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="ReturnedDate" msprop:FriendlyName="ReturnedDate" msprop:DbColumnName="ReturnedDate" msprop:design-time-name="430b1102-b26b-4f44-85f9-1ead747a5be2" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="Returned" msprop:FriendlyName="Returned" msprop:DbColumnName="Returned" msprop:design-time-name="1ee34668-af9d-4b36-8979-4fcfb77618e9" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="source_system_code" msprop:FriendlyName="source_system_code" msprop:DbColumnName="source_system_code" msprop:design-time-name="2fb78b4d-6235-402e-8e71-a6eb0ac6da38" type="xs:unsignedByte" minOccurs="0" />
+                  <xs:element name="created_at" msprop:FriendlyName="created_at" msprop:DbColumnName="created_at" msprop:design-time-name="5f6c4cf1-df92-4d49-8591-2dbe68aff273" type="xs:dateTime" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DimDate" msprop:DbTableName="DimDate" msprop:FriendlyName="DimDate" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="013d653d-d38e-4dde-b2e6-536f553c48ed">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="DateSK" msprop:FriendlyName="DateSK" msprop:DbColumnName="DateSK" msprop:design-time-name="0460e245-2d2f-460c-9858-62d58c633106" type="xs:int" />
+                  <xs:element name="Date" msprop:FriendlyName="Date" msprop:DbColumnName="Date" msprop:design-time-name="93f67bbf-8f19-4e6c-9935-1d818d8a5b17" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="Day" msprop:FriendlyName="Day" msprop:DbColumnName="Day" msprop:design-time-name="6cb1b9e5-1781-4713-ace4-014a3cc8366d">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="2" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="DaySuffix" msprop:FriendlyName="DaySuffix" msprop:DbColumnName="DaySuffix" msprop:design-time-name="48d7dd56-5029-40d9-b090-38ba0fe735ad">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="4" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="DayOfWeek" msprop:FriendlyName="DayOfWeek" msprop:DbColumnName="DayOfWeek" msprop:design-time-name="58f3d6c6-ebd6-42a1-8550-19c4edaaf212">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="9" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="DOWInMonth" msprop:FriendlyName="DOWInMonth" msprop:DbColumnName="DOWInMonth" msprop:design-time-name="cb5ee51f-dd44-4c12-92b7-b3736664119b" type="xs:unsignedByte" />
+                  <xs:element name="DayOfYear" msprop:FriendlyName="DayOfYear" msprop:DbColumnName="DayOfYear" msprop:design-time-name="4f0b64bf-91cf-4401-b1b8-318c14e36366" type="xs:int" />
+                  <xs:element name="WeekOfYear" msprop:FriendlyName="WeekOfYear" msprop:DbColumnName="WeekOfYear" msprop:design-time-name="8a3d0628-1f6f-4077-b374-971f6c3dcdee" type="xs:unsignedByte" />
+                  <xs:element name="WeekOfMonth" msprop:FriendlyName="WeekOfMonth" msprop:DbColumnName="WeekOfMonth" msprop:design-time-name="b7370cf0-33c7-4be3-85b0-2e54889d2f17" type="xs:unsignedByte" />
+                  <xs:element name="Month" msprop:FriendlyName="Month" msprop:DbColumnName="Month" msprop:design-time-name="f4ee68ae-9a9e-46ac-9ea8-0a743ed52b8d">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="2" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="MonthName" msprop:FriendlyName="MonthName" msprop:DbColumnName="MonthName" msprop:design-time-name="96fd8171-e3af-4201-9159-a62d7825a61b">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="9" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Quarter" msprop:FriendlyName="Quarter" msprop:DbColumnName="Quarter" msprop:design-time-name="569c85a5-54ef-4c09-86a1-0ec0e5957baa" type="xs:unsignedByte" />
+                  <xs:element name="QuarterName" msprop:FriendlyName="QuarterName" msprop:DbColumnName="QuarterName" msprop:design-time-name="b7665938-cca7-4cc8-a7b5-e5bf9e62dbe5">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="6" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Year" msprop:FriendlyName="Year" msprop:DbColumnName="Year" msprop:design-time-name="7c70cb6d-b805-4a9c-bb1c-f4793d051f81">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="4" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="StandardDate" msprop:FriendlyName="StandardDate" msprop:DbColumnName="StandardDate" msprop:design-time-name="083f1987-c0ec-4cc6-abea-7056f5d3090f" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="10" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="HolidayText" msprop:FriendlyName="HolidayText" msprop:DbColumnName="HolidayText" msprop:design-time-name="3e7e915d-1707-4621-84f1-7796c86012a7" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="FiscalDay" msprop:FriendlyName="FiscalDay" msprop:DbColumnName="FiscalDay" msprop:design-time-name="e3919f52-88b2-4d1c-9a38-2079df1a4ec5" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="2" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="FiscalMonth" msprop:FriendlyName="FiscalMonth" msprop:DbColumnName="FiscalMonth" msprop:design-time-name="7d648034-764c-4c11-b81d-5977902bbf82" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="2" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="FiscalMonthName" msprop:FriendlyName="FiscalMonthName" msprop:DbColumnName="FiscalMonthName" msprop:design-time-name="41718c61-733c-4c64-bc52-7bc87271db24" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="9" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="FiscalQuarter" msprop:FriendlyName="FiscalQuarter" msprop:DbColumnName="FiscalQuarter" msprop:design-time-name="a80029fc-4c93-45c1-8e8f-8c8961feb68b" type="xs:unsignedByte" minOccurs="0" />
+                  <xs:element name="FiscalQuarterName" msprop:FriendlyName="FiscalQuarterName" msprop:DbColumnName="FiscalQuarterName" msprop:design-time-name="2c854ffb-eda7-40b0-ad25-d5787d8bc69a" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="6" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="FiscalYear" msprop:FriendlyName="FiscalYear" msprop:DbColumnName="FiscalYear" msprop:design-time-name="ad7053ea-dcfd-4eaa-802c-19459abd6af3" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="4" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DimBook" msprop:DbTableName="DimBook" msprop:FriendlyName="DimBook" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="624594cf-c173-410d-b7e8-67b1d32664f3">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="book_id_SK" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="book_id_SK" msprop:DbColumnName="book_id_SK" msprop:design-time-name="a5e79642-fcfd-4ad9-9cec-10680a6de40e" type="xs:int" />
+                  <xs:element name="book_id_BK" msprop:FriendlyName="book_id_BK" msprop:DbColumnName="book_id_BK" msprop:design-time-name="5eaf520d-93fe-4871-b19b-897faf889eff" type="xs:int" />
+                  <xs:element name="title" msprop:FriendlyName="title" msprop:DbColumnName="title" msprop:design-time-name="7f23295b-7cbd-442a-b8bc-b84e9931bd07" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="400" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="isbn13" msprop:FriendlyName="isbn13" msprop:DbColumnName="isbn13" msprop:design-time-name="dccfa29b-f165-4348-b5d2-4fb53a862308" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="13" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="num_pages" msprop:FriendlyName="num_pages" msprop:DbColumnName="num_pages" msprop:design-time-name="4ab005ab-d5db-4c3f-bd80-69843639b7cc" type="xs:int" minOccurs="0" />
+                  <xs:element name="publication_date" msprop:FriendlyName="publication_date" msprop:DbColumnName="publication_date" msprop:design-time-name="6e49b2ce-cf83-4a1c-af19-27c81b5ef373" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="language_code" msprop:FriendlyName="language_code" msprop:DbColumnName="language_code" msprop:design-time-name="ad74d212-afc7-46bb-a3d5-eee9ddead5c9" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="8" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="language_name" msprop:FriendlyName="language_name" msprop:DbColumnName="language_name" msprop:design-time-name="b923816d-d63e-449a-b7fc-c09b6ddc7ed5" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="publisher_name" msprop:FriendlyName="publisher_name" msprop:DbColumnName="publisher_name" msprop:design-time-name="164a5713-5b2f-4137-891d-d18aef2bf531" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="400" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="author_name" msprop:FriendlyName="author_name" msprop:DbColumnName="author_name" msprop:design-time-name="6434b10a-c3a9-48af-b66c-8391d2b1435c" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="400" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="source_system_code" msprop:FriendlyName="source_system_code" msprop:DbColumnName="source_system_code" msprop:design-time-name="ebbbd5d3-f687-424d-8616-0873d93cf67e" type="xs:unsignedByte" minOccurs="0" />
+                  <xs:element name="start_date" msprop:FriendlyName="start_date" msprop:DbColumnName="start_date" msprop:design-time-name="51f82e04-f516-42b2-9798-7a1254eeb5c8" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="end_date" msprop:FriendlyName="end_date" msprop:DbColumnName="end_date" msprop:design-time-name="4e8ba4b6-d568-4eb7-b120-0fbb8536d37e" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="is_current" msprop:FriendlyName="is_current" msprop:DbColumnName="is_current" msprop:design-time-name="3e7654fb-21e5-4143-a969-5349cf11257a" type="xs:unsignedByte" minOccurs="0" />
+                  <xs:element name="language_id" msprop:FriendlyName="language_id" msprop:DbColumnName="language_id" msprop:design-time-name="26e5228d-f5e7-4de2-844c-d2c6b6e390a2" type="xs:int" minOccurs="0" />
+                  <xs:element name="author_id" msprop:FriendlyName="author_id" msprop:DbColumnName="author_id" msprop:design-time-name="85759707-0f4d-438d-bc67-6603aeb31520" type="xs:int" minOccurs="0" />
+                  <xs:element name="publisher_id" msprop:FriendlyName="publisher_id" msprop:DbColumnName="publisher_id" msprop:design-time-name="89ab9223-68e4-4a2f-a29d-b6e9cb0be310" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DimShippingMethod" msprop:DbTableName="DimShippingMethod" msprop:FriendlyName="DimShippingMethod" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="2b546edf-8a96-48e2-af67-7e9a1be3ef38">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="methodSK" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="methodSK" msprop:DbColumnName="methodSK" msprop:design-time-name="92ab7cde-a278-465c-b8b0-a91a5115a76e" type="xs:int" />
+                  <xs:element name="method_id_BK" msprop:FriendlyName="method_id_BK" msprop:DbColumnName="method_id_BK" msprop:design-time-name="49691644-89db-4c6d-83de-a71af2e3e02a" type="xs:int" />
+                  <xs:element name="method_name" msprop:FriendlyName="method_name" msprop:DbColumnName="method_name" msprop:design-time-name="57f06956-9dbf-4471-bf6a-7acc7f7afbfc" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="source_system_code" msprop:FriendlyName="source_system_code" msprop:DbColumnName="source_system_code" msprop:design-time-name="00ecbcb8-5639-45d1-b6eb-785e4ae40e06" type="xs:unsignedByte" minOccurs="0" />
+                  <xs:element name="start_date" msprop:FriendlyName="start_date" msprop:DbColumnName="start_date" msprop:design-time-name="1ce36456-8607-436f-9ffb-aa10f736f4c1" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="end_date" msprop:FriendlyName="end_date" msprop:DbColumnName="end_date" msprop:design-time-name="a321c57e-81ef-4f6e-aadc-c0db14940fca" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="is_current" msprop:FriendlyName="is_current" msprop:DbColumnName="is_current" msprop:design-time-name="bf220815-765f-4e12-991c-569fb9bcf143" type="xs:unsignedByte" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DimCustomer" msprop:DbTableName="DimCustomer" msprop:FriendlyName="DimCustomer" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="9eec2bef-97fb-455c-b356-c8c1810b836b">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="customerSK" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="customerSK" msprop:DbColumnName="customerSK" msprop:design-time-name="00f11e73-1328-4f19-8ae0-238aa62fe996" type="xs:int" />
+                  <xs:element name="customerBK" msprop:FriendlyName="customerBK" msprop:DbColumnName="customerBK" msprop:design-time-name="1e72a66e-0b20-430a-bbf8-2f54de78be24" type="xs:int" />
+                  <xs:element name="first_name" msprop:FriendlyName="first_name" msprop:DbColumnName="first_name" msprop:design-time-name="a78d5ea5-1de4-4255-9b45-87db165ba825" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="200" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="last_name" msprop:FriendlyName="last_name" msprop:DbColumnName="last_name" msprop:design-time-name="2a209eed-18f3-42fa-9832-e2d4e8e1916a" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="200" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="email" msprop:FriendlyName="email" msprop:DbColumnName="email" msprop:design-time-name="ef6b36d9-fb8f-4878-b28b-c02f62cda13b" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="350" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="street_number" msprop:FriendlyName="street_number" msprop:DbColumnName="street_number" msprop:design-time-name="cadbb13d-abf9-444a-8e62-ee2df6cc2ef6" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="10" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="street_name" msprop:FriendlyName="street_name" msprop:DbColumnName="street_name" msprop:design-time-name="79e041a9-0317-435f-934d-26ef0476e92c" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="200" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="city" msprop:FriendlyName="city" msprop:DbColumnName="city" msprop:design-time-name="1df5e5aa-3758-4d7f-8dbc-779728992d30" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="country_name" msprop:FriendlyName="country_name" msprop:DbColumnName="country_name" msprop:design-time-name="cbd80b9b-611e-4a32-abaa-c9d041b3ebaf" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="200" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="address_status" msprop:FriendlyName="address_status" msprop:DbColumnName="address_status" msprop:design-time-name="0e8f4fc7-83d1-48c9-b843-979fc015009f" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="30" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="system_source_code" msprop:FriendlyName="system_source_code" msprop:DbColumnName="system_source_code" msprop:design-time-name="f8a4abee-fc47-4228-a0be-2f83a6624999" type="xs:unsignedByte" minOccurs="0" />
+                  <xs:element name="start_date" msprop:FriendlyName="start_date" msprop:DbColumnName="start_date" msprop:design-time-name="858571a1-e6b1-43a1-b09e-2f9a3e929de9" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="end_date" msprop:FriendlyName="end_date" msprop:DbColumnName="end_date" msprop:design-time-name="4c12b405-c677-48cc-876c-5135e5322f8d" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="is_current" msprop:FriendlyName="is_current" msprop:DbColumnName="is_current" msprop:design-time-name="f679f0b7-4e90-42bb-afe2-bacdde73e008" type="xs:unsignedByte" minOccurs="0" />
+                  <xs:element name="countryBK" msprop:FriendlyName="countryBK" msprop:DbColumnName="countryBK" msprop:design-time-name="0c15c7e9-18b1-406b-9bdc-4c5c3b11d723" type="xs:int" minOccurs="0" />
+                  <xs:element name="addressBK" msprop:FriendlyName="addressBK" msprop:DbColumnName="addressBK" msprop:design-time-name="b385c6fe-69eb-4ca6-83c2-a3016b209bd7" type="xs:int" minOccurs="0" />
+                  <xs:element name="address_statusBK" msprop:FriendlyName="address_statusBK" msprop:DbColumnName="address_statusBK" msprop:design-time-name="2ac49b28-6806-4761-a82b-caa1f1c1674b" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:choice>
+        </xs:complexType>
+        <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_FactOrder" />
+          <xs:field xpath="order_id" />
+        </xs:unique>
+        <xs:unique name="dbo_DimDate_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimDate" />
+          <xs:field xpath="DateSK" />
+        </xs:unique>
+        <xs:unique name="dbo_DimBook_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimBook" />
+          <xs:field xpath="book_id_SK" />
+        </xs:unique>
+        <xs:unique name="dbo_DimShippingMethod_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimShippingMethod" />
+          <xs:field xpath="methodSK" />
+        </xs:unique>
+        <xs:unique name="dbo_DimCustomer_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimCustomer" />
+          <xs:field xpath="customerSK" />
+        </xs:unique>
+        <xs:keyref name="FK_FactOrder_DimShippingMethod" refer="dbo_DimShippingMethod_Constraint1">
+          <xs:selector xpath=".//dbo_FactOrder" />
+          <xs:field xpath="shippingMethodSK" />
+        </xs:keyref>
+        <xs:keyref name="FK_FactOrder_DimBook" refer="dbo_DimBook_Constraint1">
+          <xs:selector xpath=".//dbo_FactOrder" />
+          <xs:field xpath="bookSK" />
+        </xs:keyref>
+        <xs:keyref name="FK_FactOrder_DimDate" refer="dbo_DimDate_Constraint1">
+          <xs:selector xpath=".//dbo_FactOrder" />
+          <xs:field xpath="DateSK" />
+        </xs:keyref>
+        <xs:keyref name="FK_FactOrder_DimCustomer" refer="dbo_DimCustomer_Constraint1">
+          <xs:selector xpath=".//dbo_FactOrder" />
+          <xs:field xpath="customerSK" />
+        </xs:keyref>
+      </xs:element>
+    </xs:schema>
+    <DWH_x0020_Gravity_x0020_Books xmlns="" />
+  </Schema>
+</DataSourceView>

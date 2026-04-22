@@ -1,0 +1,40 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\AcTiVE\\source\\repos\\project analysis\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FF2DCDDA-CAAB-33C2-29BC-6CDF5D14F191}|project analysis\\project analysis.dwproj|C:\\Users\\AcTiVE\\source\\repos\\project analysis\\project analysis\\DWH Gravity Books.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{FF2DCDDA-CAAB-33C2-29BC-6CDF5D14F191}|project analysis\\project analysis.dwproj|solutionrelative:project analysis\\DWH Gravity Books.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DWH Gravity Books.cube [Design]",
+              "DocumentMoniker": "C:\\Users\\AcTiVE\\source\\repos\\project analysis\\project analysis\\DWH Gravity Books.cube",
+              "RelativeDocumentMoniker": "project analysis\\DWH Gravity Books.cube",
+              "ToolTip": "C:\\Users\\AcTiVE\\source\\repos\\project analysis\\project analysis\\DWH Gravity Books.cube [Design]",
+              "RelativeToolTip": "project analysis\\DWH Gravity Books.cube [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-17T19:33:18.503Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
